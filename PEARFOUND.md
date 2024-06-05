@@ -1,1 +1,2 @@
-PEARFOUND
+"The Smiling Pear, the Happy Pear, welcome to play hide and seek with the pears! PEARFOUND is a searching and level-advancing game themed around big-faced pears. On the home page, choose how many pears you want to search for, then enter the pear orchard and find the correct targets among a pile of pears. Be careful! Please find them within the specified time, after which the pears will hide. Click on the correct pear before the countdown ends to pass the pears' test. Go for it!"
+![Simulator Screenshot - iPhone 8 Plus - 2024-06-05 at 23 15 53](https://github.com/weqrewqre/PEARFOUND/assets/157354431/37c24a4b-e0e1-451c-bfec-148c3d52de5c)
